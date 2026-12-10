@@ -1,0 +1,3 @@
+C:\Програмування тут\ЛЗ\Lab16\Lab16\ARM64\Debug\Lab16.vcxproj.AssemblyReference.cache
+C:\Програмування тут\ЛЗ\Lab16\Lab16\ARM64\Debug\Lab16.MyForm.resources
+C:\Програмування тут\ЛЗ\Lab16\Lab16\ARM64\Debug\Lab16.vcxproj.GenerateResource.cache
